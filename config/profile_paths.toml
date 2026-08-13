@@ -1,0 +1,5 @@
+# Local PATH entries for login shells.
+# Keep each array on one line; lib/path_setup.sh reads quoted strings.
+
+prepend = ["~/bin", "~/.local/bin", "~/.local/share/npm/bin"]
+append = ["/opt/homebrew/bin", "/usr/local/bin"]
